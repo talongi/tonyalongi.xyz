@@ -16,7 +16,7 @@ My master's is in applied experimental and engineering psychology, which is a lo
 
 > DiFonzo, N., Alongi, A., & Wiele, P. (2020). "Apology, Restitution, and Forgiveness After Psychological Contract Breach." *Journal of Business Ethics*, 161(1), 53–69. [doi.org/10.1007/s10551-018-3984-1](https://doi.org/10.1007/s10551-018-3984-1)
 
-It looked at what happens after an organization breaks a promise to someone — whether apologizing helps, whether making it right helps more, and when people actually forgive. I still think about it when a member has a bad experience and the question is what would actually fix it, versus what just sounds good in a meeting.
+It looked at what happens after an organization breaks a promise to someone: whether apologizing helps, whether making it right helps more, and when people actually forgive. I still think about it when a member has a bad experience and the question is what would actually fix it, versus what just sounds good in a meeting.
 
 ### Now
 
@@ -26,7 +26,7 @@ At work, I'm setting up a regular synthesis cadence so research findings don't d
 
 ### Outside work
 
-I lift weights three times a week, play pickleball when I can, bake sourdough, fish, and camp with my family. I practice Zen in the Sanbo lineage. I read a lot about decision-making and systems thinking, probably more than I act on. Liverpool and the Bills take up more of my weekends than they should.
+I lift weights, play pickleball when I can, bake sourdough, fish, and camp with my family. I practice Zen in the Sanbo lineage. I read a lot about decision-making and systems thinking, probably more than I act on. Liverpool and the Bills take up more of my weekends than they should.
 
 ### Contact
 
