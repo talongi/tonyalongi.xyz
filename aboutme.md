@@ -1,35 +1,33 @@
 ---
 layout: page
 title: About me
-subtitle: UX researcher in Rochester, NY
+subtitle: UX researcher in Brighton, NY
 ---
 
-I'm Tony Alongi, a UX researcher based near Rochester, New York. For about twelve years I've studied how people make sense of complex systems — and where those systems quietly fail the people using them.
+I'm Tony Alongi. I live in Brighton, just outside Rochester, and I do UX research for a health insurer.
 
-Most of my work is in health insurance, where I research the member experience across digital products and the services behind them. My approach is mixed-methods: interviews and usability studies alongside call listening, surveys, app reviews, and operational signals, synthesized into findings a product team can actually act on. I'm especially interested in research that changes a decision, not research that just fills a deck.
+I've been doing research for about twelve years. Most of it comes down to something pretty simple: watch where people get stuck, then figure out whether the problem is the screen in front of them or something further upstream. Usually it's both. I interview people, run usability tests, listen to member calls, and look at surveys and app reviews. None of that is all that useful on its own. The useful part is putting it together in a way that helps someone decide what to do next.
 
-I also run a small independent practice, Alongi Research & Strategy, taking on occasional UX research and strategic discovery work.
+I also do a little consulting on the side, under the name Alongi Research & Strategy. It's small on purpose. Mostly it's a place to try things I don't get to try at work.
 
 ### Background
 
-I hold a master's degree in Applied Experimental and Engineering Psychology. Earlier in my career I co-authored academic work on how organizations repair trust after breaking a promise:
+My master's is in applied experimental and engineering psychology, which is a long name for studying how people interact with systems. Before UX, I was headed toward academia. I co-authored one paper from that period:
 
 > DiFonzo, N., Alongi, A., & Wiele, P. (2020). "Apology, Restitution, and Forgiveness After Psychological Contract Breach." *Journal of Business Ethics*, 161(1), 53–69. [doi.org/10.1007/s10551-018-3984-1](https://doi.org/10.1007/s10551-018-3984-1)
 
-Three experiments examined how apology and restitution affect forgiveness after a psychological contract breach — a question that still shapes how I think about service design and member trust.
+It looked at what happens after an organization breaks a promise to someone — whether apologizing helps, whether making it right helps more, and when people actually forgive. I still think about it when a member has a bad experience and the question is what would actually fix it, versus what just sounds good in a meeting.
 
 ### Now
 
-*Updated December 2026.*
+*December 2026.*
 
-- Building a lightweight, cadence-anchored synthesis process at work, so research signals compound instead of expiring after each study.
-- Exploring where AI evaluation and UX research meet — how you test a system whose behavior shifts, and what "good" evidence looks like there.
-- Turning this site into a quiet workshop for writing, notes, and projects, at whatever pace they actually happen.
+At work, I'm setting up a regular synthesis cadence so research findings don't die after each study ends. I'm also spending a lot of time on AI products and how you'd evaluate one properly. I don't think anyone has that figured out yet, including me. And I'm rebuilding this site, slowly.
 
-### Elsewhere
+### Outside work
 
-Outside work: progressive barbell training, pickleball, sourdough, fishing, and family camping. I practice Zen in the Sanbo lineage and read widely in systems thinking, decision-making, and behavioral economics. Liverpool and the Buffalo Bills, for better or worse.
+I lift weights three times a week, play pickleball when I can, bake sourdough, fish, and camp with my family. I practice Zen in the Sanbo lineage. I read a lot about decision-making and systems thinking, probably more than I act on. Liverpool and the Bills take up more of my weekends than they should.
 
 ### Contact
 
-The best way to reach me is [tony.alongi@hey.com](mailto:tony.alongi@hey.com). I'm also on [GitHub](https://github.com/talongi) and [LinkedIn](https://www.linkedin.com/in/aalongi2).
+Email is best: [tony.alongi@hey.com](mailto:tony.alongi@hey.com). I'm also on [GitHub](https://github.com/talongi) and [LinkedIn](https://www.linkedin.com/in/aalongi2).
