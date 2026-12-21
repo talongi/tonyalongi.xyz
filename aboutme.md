@@ -2,6 +2,7 @@
 layout: page
 title: About me
 subtitle: UX researcher in Brighton, NY
+share-title: "About me | Tony Alongi"
 ---
 
 I'm Tony Alongi. I live in Brighton, just outside Rochester, and I do UX research for a health insurer.
